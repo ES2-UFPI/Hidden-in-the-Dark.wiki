@@ -43,3 +43,18 @@ O projeto irá utilizar as seguintes tecnologias para implementação:
 * O servidor é desenvolvido em [Node.js](https://nodejs.org/en/) sendo escrito em JavaScript e também utilizando o [Express](https://expressjs.com/pt-br/) que é uma framework que possui diversas características que facilitam o desenvolvimento da nossa aplicação. 
 * A comunicação entre cliente e o servidor será feita utilizando o [Socket.io](https://socket.io). 
 * Como banco de dados será utilizado o [MySQL](https://www.mysql.com) que utiliza a linguagem SQL.
+
+***
+
+***
+
+# Integrantes:
+Felipe - [FelipeTorress](https://github.com/FelipeTorress)
+
+Gustavo André - [tiratreco](https://github.com/tiratreco)
+
+Weslley - [sirwez](https://github.com/sirwez)
+
+Lucas - [LucasG-Silva](https://github.com/LucasG-Silva)
+
+Gustavo Assunção - [gustavogk](https://github.com/gustavogk)
