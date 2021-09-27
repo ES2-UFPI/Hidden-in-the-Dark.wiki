@@ -17,11 +17,3 @@ Os itens desbloqueiam aparências que podem ser utilizadas pelos jogadores nas p
 ## Conta
 Para jogar, é preciso que o jogador crie uma conta. Nela, serão salvos os itens, pontos e histórico de partidas.
 
-***
-
-# Integrantes:
-Felipe - [FelipeTorress](https://github.com/FelipeTorress)
-Gustavo André - [tiratreco](https://github.com/tiratreco)
-Weslley - [sirwez](https://github.com/sirwez)
-Lucas - [LucasG-Silva](https://github.com/LucasG-Silva)
-Gustavo Assunção - [gustavogk](https://github.com/gustavogk)
