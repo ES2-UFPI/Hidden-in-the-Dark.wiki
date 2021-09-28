@@ -1,3 +1,6 @@
+# Documentos
+## <a href="https://docs.google.com/document/d/1GeLNCjv3s6-QBB-IXeQYMk-_zbsUMB5WxwgE48l10Wg/edit?usp=sharing">Especificação de Requisitos de Software</a>
+
 # Arquitetura do Software
 Nesta página estão contidas informações sobre a arquitetura do jogo Hidden-in-the-Dark.
 
