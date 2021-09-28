@@ -46,15 +46,12 @@ O projeto irá utilizar as seguintes tecnologias para implementação:
 
 ***
 
-***
 
-# Integrantes:
-Felipe - [FelipeTorress](https://github.com/FelipeTorress)
-
-Gustavo André - [tiratreco](https://github.com/tiratreco)
-
-Weslley - [sirwez](https://github.com/sirwez)
-
-Lucas - [LucasG-Silva](https://github.com/LucasG-Silva)
-
-Gustavo Assunção - [gustavogk](https://github.com/gustavogk)
+# Integrantes
+<p>
+Felipe Torres <a href="https://github.com/FelipeTorress">FelipeTorress</a><br>
+Gustavo André <a href="https://github.com/tiratreco">tiratreco</a><br>
+Weslley <a href="https://github.com/sirwez">sirwez</a><br>
+Lucas Gomes<a href="https://github.com/LucasG-Silva">LucasG-Silva</a><br>
+Gustavo Assunção <a href="https://github.com/gustavogk">gustavogk</a><br>
+</p>
