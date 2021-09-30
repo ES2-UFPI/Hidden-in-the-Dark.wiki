@@ -1,5 +1,8 @@
 # Documentos
-## <a href="https://docs.google.com/document/d/1GeLNCjv3s6-QBB-IXeQYMk-_zbsUMB5WxwgE48l10Wg/edit?usp=sharing">Especificação de Requisitos de Software</a>
+<p>
+<a href="https://docs.google.com/document/d/1GeLNCjv3s6-QBB-IXeQYMk-_zbsUMB5WxwgE48l10Wg/edit?usp=sharing">Especificação de Requisitos de Software</a><br>
+<a href="https://docs.google.com/spreadsheets/d/1vpcHA2ZH3hi0fEChM3JDNVs5Ow1XCvogpUAstIedJtI/edit?usp=sharing">Product BackLog</a>
+</p>
 
 # Arquitetura do Software
 Nesta página estão contidas informações sobre a arquitetura do jogo Hidden-in-the-Dark.
