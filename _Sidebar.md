@@ -1,7 +1,7 @@
 
-- [[Hidden in the Dark]]
+- [[Home]]
   - [[Gameplay]]
-  - [[Lobby]]
+  - [[Home#Lobby]]
   - [[Partida]]
   - [[Itens]]
   - [[Conta]]
