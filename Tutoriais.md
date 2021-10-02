@@ -7,9 +7,10 @@ O Phaser é um framework para o desenvolvimento de jogos para o Canvas, que é u
 
 ## Instalação
 [Tutorial em Vídeo (Instalação e Desenvolvimento do Jogo Parte 1/2)](https://youtu.be/LnlltuZn6v0)
-Confira os arquivos (index e assets) da parte 1 do tutorial: [link](https://drive.google.com/drive/folders/1VyolxtGGuU4WGIdItgfqmLcs7cXH2CYT?usp=sharing)
 
-Podemos utilizar o Phaser na nossa página HTML através da importação do arquivo baixado no site oficial ou através do cdn, que será o método utilizado no exemplo de um jogo na próxima parte do tutorial. Para o funcionamento da página, é preciso ter um servidor web para hospedar o projeto. Podemos utilizar o próprio servidor do tutorial ou outros servidores, como o Apache.
+[Arquivos referentes a primeira parte do projeto](https://drive.google.com/drive/folders/1VyolxtGGuU4WGIdItgfqmLcs7cXH2CYT?usp=sharing)
+
+Podemos utilizar o Phaser na nossa página HTML através da importação do arquivo baixado no site oficial ou através do cdn, que será o método utilizado no exemplo um jogo na próxima parte do tutorial. Para o funcionamento da página, é preciso ter um servidor web para hospedar o projeto. Podemos utilizar o próprio servidor do tutorial ou outros servidores, como o Apache.
 
 `<script src="//cdn.jsdelivr.net/npm/phaser@3.55.2/dist/phaser.min.js"></script>`
 ## Desenvolvimento do Jogo
