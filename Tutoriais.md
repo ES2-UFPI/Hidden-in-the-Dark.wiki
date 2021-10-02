@@ -2,6 +2,92 @@
 ## NodeJS
 ## Express
 ## MySQL
+## Integrando NodeJS ao MySQL
+Nesse tutorial será mostrado como utilizar o Node.js para persistir dados no MySQL.
+
+Vale lembrar que existem diversas maneiras de usar MySQL com Node, logo, deve-se entender que será apresentada UMA das diversas opções de como conectar e utilizar MySQL com Node.js.
+
+Se preferir, pode assistir ao vídeo abaixo ao invés de ler o tutorial.
+
+[Usar o Node.js para executar queues MySQL](https://youtu.be/7n691r9OPyM)
+
+### Criando o Projeto
+
+Para facilitar o tutorial, crie uma pasta de qualquer nome e dentro dela crie dois arquivos: db.js e index.js, ambos vazios.
+
+Agora utilize o terminal e dentro dessa pasta e execute “npm init” para criar o package.json e inicializar o projeto node, depois disso, ainda no terminal, mande instalar a dependência mysql2, utilizando a seguinte linha no terminal:
+```
+npm install mysql2
+```
+### Criando a conexão
+
+Agora vamos abrir o arquivo db.js e criar a conexão com o banco de dados, usando o pacote que acabou de ser instalado.
+```
+async function connect(){
+    if(global.connection && global.connection.state !== 'disconnected')
+        return global.connection;
+
+    const mysql = require("mysql2/promise");
+    const connection = await mysql.createConnection("mysql://root:senha@localhost:3306/banco");
+    console.log("Conectou no MySQL!");
+    global.connection = connection;
+    return connection;
+}
+```
+Ignorando o primeiro if que falaremos depois, vamos para a constante mysql criada no código, nós começamos a conexão carregando o pacote, mais especificamente o "_mysql2/promise_", Com esta constante mysql, chamamos a função _createConnection_ que espera a nossa string de conexão com o banco.
+
+Nesse ponto você deve substituir pelos dados da sua instalação de MySQL, no formato:  "mysql://usuario:senha@servidor:porta/bancoUtilizado"
+
+Veja que foi usada a palavra _await_ antes do _createConnection_, isso porque o essa função é assíncrona, o que nos obriga a usar async/await para garantir que a instrução a seguir só aconteça depois da conexão já estabelecida.
+
+No fim da função de conexão, nós armazenamos ela em uma variável global e nesse ponto agora vamos voltar ao _if_ inicial do código. Como ficar criando várias de conexões com o MySQL é um processo lento e consome muitos recursos do servidor, vamos criar apenas uma vez e colocá-la em uma variável global, para assim, quando a conexão for chamada outra vez, ela vai entrar naquele _if_ inicial que verifica se já não existe uma conexão global conectada, se sim, apenas retornar ela.
+
+Agora que temos a conexão estabelecida, vamos fazer parte de um CRUD para testar o código (mais precisamente um INSERT e um SELECT)
+
+### SELECT
+
+No mesmo módulo db.js, criamos outra função para realizar um _select_ no BD.
+```
+async function selectClientes(){
+    const conn = await connect();
+    const [rows] = await conn.query('SELECT * FROM clientes;');
+    return rows;
+}
+```
+Nesta função, nós realizamos a conexão e depois usamos a função query com este objeto _connection_ recém criado, o retorno da query é um array de arrays cheio de informações, onde utilizaremos somente o array nomeado rows que traz as linhas resultantes da consulta.
+
+Note o uso do _await_ que possui o mesmo intuito do uso passado no outro código
+
+### INSERT
+Agora é hora de inserir dados no Banco e pra isso vamos novamente ao db.js para mais uma nova função.
+```
+async function insertClientes(customer){
+    const conn = await connect();
+    const sql = 'INSERT INTO clientes(nome,idade,uf) VALUES (?,?,?);';
+    const values = [customer.nome, customer.idade, customer.uf];
+    return await conn.query(sql, values);
+}
+module.exports = {selectCustomers, insertClientes}
+```
+No mais, a construção desta função segue a mesma lógica do SELECT anterior, onde utilizamos uma string para realizar uma ação no banco passando os valores recebidos, valendo lembrar de exportar as duas ultimas funções criadas para usarmos no index.js
+
+Agora finalmente no arquivo index.js temos o seguinte código:
+```
+(async () => {
+    const db = require("./db");
+    console.log('Começou!');
+    
+    console.log('INSERT INTO CLIENTES');
+    const result = await db.insertCustomer({nome: "Zé", idade: 18, uf: "SP"});
+    console.log(result);
+
+    console.log('SELECT * FROM CLIENTES');
+    const clientes = await db.selectCustomers();
+    console.log(clientes);
+})();
+```
+Nele fazemos uma rotina de execução para testar o banco utilizando os métodos que desenvolvemos.
+Primeiro pegamos o arquivo do banco criado, estabelecemos a conexão, depois inserimos no banco passando um objeto (criado na seção de MySQL anterior) e logo após recuperamos do banco a informação inserida.
 
 # Phaser
 O Phaser é um framework para o desenvolvimento de jogos para o Canvas, que é uma tag HTML usada para desenhar elementos gráficos, através da linguagem JavaScript. É um framework de fácil uso, capaz de funcionar tanto em navegadores de desktop quanto em navegadores mobile, exigindo apenas o suporte ao Canvas. No seu [site](https://phaser.io/) é possível encontrar vários tutoriais, exemplos de código, documentação e [downloads](https://phaser.io/download/stable) do framework.
