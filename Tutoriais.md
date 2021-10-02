@@ -2,6 +2,53 @@
 ## NodeJS
 ## Express
 ## MySQL
+A seguir será mostrada algumas formas de se instalar o MySQL no computador.
+
+Se preferir assistir o vídeo da instalação clique aqui [Instalando o MySQL](https://youtu.be/tixIzzghU1Q)
+
+### SGBD do MySQL
+Primeiramente vamos baixar o instalador global do Mysql o [MySQL Installer](https://dev.mysql.com/downloads/installer/) (iremos baixar o arquivo de menor tamanho que é só o instalador e ele se encarregará de baixar o resto na hora da instalação, ou você pode baixar o instalador que já traz todas as dependência que possui maior tamanho)
+
+Na página seguinte é pedido para realizar login no site para fazer o download, mas existe um link para baixar sem fazer login _"No thanks, just start my download."_
+
+Após baixar o instalador do MySQL, execute-o, ele ira pedir acesso de administrador, é só aceitar.
+
+A primeira tela do instalador do MySQL pede para aceitarmos os termos de licença, se concordar aceite (marcando o checkbox _I accept the license terms_) e clique em Next.
+
+Na seguinte tela, o instalador oferece 5 tipos de instalação:
+* Developer Default: inclui o servidor Mysql, ferramentas como Shell, Router e Workbench, conectores, etc.
+* Server only
+* Client only: não instala o servidor MySQL
+* Full: Tudo
+* Custom: você escolhe o que instalar
+
+No nosso caso iremos escolher o "Developer Default", se preferir outro escolha e clique em Next.
+
+Na sequência o instalador deve verificar se falta alguma dependência para algum dos componentes selecionados para instalação, se houver a falta de alguma dependência, basta clicar em Execute que o instalador do Mysql baixa o instalador desta dependência e a instala, lembrando que se tiver mais de uma dependência para ser instalada no seu computador o instalador do MySQL não vai continuar enquanto não atender os requisitos.
+
+Quando as dependências estiverem devidamente instaladas, clique em Next.
+
+Depois o instalador apresenta o que será baixado para instalação no seu computador, se estiver tudo certo clique em Execute, então o instalador vai baixar tudo que precisa e um processo de download dos componentes será iniciado, ao termino, clique em Executar e tudo será instalado. Após todos os componentes estarem instalados, clique em Next
+
+Agora o instalador mostra algumas opções de configuração de rede e outras configurações, se estiver instalando um servidor para desenvolvimento, simplesmente aceite (nosso caso) clicando em Next
+
+Na sequência, chega o momento de configurar a forma de acesso do usuário, você pode escolher entre dois metodos, sendo o primeiro com senha encriptada o mais recomendado e o que iremos utilizar.
+
+A tela seguinte pede para definirmos uma senha para o usuário root, ou seja, o usuário administrador, depois de criar sua senha, clique em Next para continuar.
+
+Na tela seguinte, podemos configurar se queremos que o servidor do MySQL seja gerenciado como um processo do Windows, se deve ser iniciado quando o sistema iniciar e sob qual usuário o processo do servidor do MySQL deve ser executado, a forma padrão que ja está configurada é que permite tudo o que foi dito e é a que iremos utilizar.
+
+Por fim, aparecerão algumas telas de aplicação de instalações e confirmações, basta apenas ir dando Next até a ultima tela onde você poderá copiar o log da instalação para a memória do seu computador e/ou iniciar algumas ferramentas de utilização do MySQL como o MySQL Workbench e o MysQL Shell, bastando apenas clicar em finish.
+
+### XAMPP
+O XAMPP é um aplicativo gratuito, utilizado para instalar a distribuição Apache, contendo MySQL, PHP e Perl.
+
+Para realizar o donwload é necessário ir no [site oficial](https://www.apachefriends.org/pt_br/download.html), selecionar o seu SO e realizar o donwload.
+
+A instalação do programa segue o padrão Windows de "apenas clicar em Next".
+
+Depois disso é só executar o aplicativo e na tela que se abrirá, dar _Start_ no serviço do Apache e depois no do MySQL e depois clicar na opção _Admin_ no serviço do MySQL, onde será aberto no seu navegador uma interface gráfica para a utilização do banco como se fosse um tipo de Workbench do SGBD MySQL.
+
 ## Integrando NodeJS ao MySQL
 Nesse tutorial será mostrado como utilizar o Node.js para persistir dados no MySQL.
 
