@@ -11,6 +11,7 @@ const express = require('express');
 
 const app = express();
 ```
+Configuramos o Express pra utilizar JSON(Javascript Object Notation) e iniciamos uma constante projects com um vetor vazio para guardar os dados das requisições feitas ao back-end.
 ```
 app.use(express.json());
 
