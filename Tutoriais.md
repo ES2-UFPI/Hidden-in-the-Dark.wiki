@@ -31,6 +31,8 @@ app.get('/projects', (request, response) => {
     return response.json(results);
 });
 ```
+Por fim configuramos o express no nosso back-end Node para escutar a porta:
+localhost:3333
 ```
 app.listen(3333, ()=>{
     console.log(' backend started!')
