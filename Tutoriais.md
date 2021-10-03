@@ -1,6 +1,14 @@
 # Servidor
 ## NodeJS
 ## Express
+## Exemplo de Código(NodeJS + Express)
+Com o NodeJS e Express devidamente instalamos veremos a seguir um exemplo de uso.
+```
+const { response, request } = require('express');
+const express = require('express');
+
+const app = express();
+```
 ## MySQL
 A seguir será mostrada algumas formas de se instalar o MySQL no computador.
 
