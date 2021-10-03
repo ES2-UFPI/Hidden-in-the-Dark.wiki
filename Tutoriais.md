@@ -262,7 +262,7 @@ Depois disso, utilizamos o plugin de física para criar o grupo estático _platf
 ### Parte 2
 [Desenvolvimento do Jogo Parte 2/2](https://youtu.be/6cuMik7nRa0)
 
-####Jogador
+#### Jogador
 Com o mundo do jogo já construído nos voltamos a criação dos atores e objetos para “povoa-lo”, começando com o jogador e suas animações:
 ```
 player = this.physics.add.sprite(100, 450, 'dude');
@@ -294,7 +294,7 @@ this.anims.create({
 As primeiras 3 linhas do código criam um sprite chamado player, ele é criado através da Factory Physics Game Object (this.physics.add), que significa que ele possui um corpo de Física dinâmico por padrão. Damos a ele um ressalto de 0.2, o que significa que ao cair no chão ele terá um leve ricochete e, na terceira, definimos que ele colidira com os limites do jogo, como definimos uma tela de 800x600 ele não poderá sair dessa área, logo ele permanecerá nos limites da tela.
 O personagem ‘dude’ foi carregado como uma sprite sheet, pois ele contem quadros de animação, se aberto o arquivo ‘dude’ na pasta assets do arquivo do tutorial verá que existem 9 versões do personagem na mesma imagem, 4 para a direita, 4 para a esquerda e 1 encarando a tela.
 Definimos 2 funções de movimentação no plano e uma para quando o personagem estiver parado, e terá um repeat com valor em -1 para a animação entrar em loop.
-####Física
+#### Física
 O Phaser tem suporte a diferentes sistemas de física, para este jogo usaremos o Arcade Physics, pois é mais leve e simples, perfeito para navegadores moveis.
 Quando um Physics Sprite é criado, ele recebe uma propriedade body, que é uma referência ao seu Arcade Physics Body. Este representa o sprite como um corpo físico na engine Arcade Physics.
 Podemos simular gravidade no nosso jogo usando:
@@ -307,7 +307,7 @@ this.physics.add.collider(player, platforms);
 ```
 O collider recebe dois objetos, testa colisão e os separa. Nesse caso passamos o sprite do jogador e o grupo das plataformas, a função testa a colisão para todos os membros do grupo, o que nos livra de ter que definir ela para cada objeto em separado.
 Essas duas funções são adicionadas a sessão ‘create’ do código.
-####Controles
+#### Controles
 Com a física e o cenário criados precisamos agora fazer o player se movimentar. O phaser dispõe de um gerenciador de inputs do teclado e com essa pequena função:
 ```
 cursors = this.input.keyboard.createCursorKeys();
@@ -341,7 +341,7 @@ if (cursors.up.isDown && player.body.touching.down)
 ```
 O código primeiro verifica se a direcional ‘left’ está pressionada, se sim se movimentará para a esquerda no plano, indicado pela velocidade negativa, caso não, será verificado se a direcional ‘right’ está, se também não estive então a velocidade será zerada, ocasionando na parada total do personagem e será chamada a animação de turn, que mostrará o índice 4 do sprite ‘dude’.
 A parte final é responsável pela capacidade de pular do personagem, verifica-se se a direcional ‘up’ pressionada, e também verifica se o personagem está colidindo com alguma plataforma, para indicar a necessidade de apoio para pular, caso sim, será definida uma velocidade de 330px/s em direção ao topo e logo após cairá automaticamente devido a gravidade que definimos anteriormente.
-####Estrelas
+#### Estrelas
 Daremos agora um proposito ao jogo criando algumas estrelas para o jogador coletar e assim então aumentando um ‘score’. Na função create adicionamos:
 ```
 stars = this.physics.add.group({
@@ -374,7 +374,7 @@ function collectStar (player, star)
 }
 ```
 Que basicamente desativara o objeto e o tornara invisível quando o player o sobrepor.
-####Pontuação
+#### Pontuação
 Para complementar o objetivo das estrelas precisamos definir um score e incrementa-lo a cada estrela coletada. Para isso usamos um Text Game Object. Criamos 2 variáveis, uma para a pontuação e outra para o objeto de texto:
 ```
 var score = 0;
@@ -396,7 +396,7 @@ function collectStar (player, star)
 }
 ```
 Assim será adicionado 10 pontos no score toda vez que uma estrela for coletada.
-####Bombas
+#### Bombas
 Vamos adicionar alguns inimigos ao jogo agora, a ideia geral é que ao coletar o primeiro grupo de estrelas será adicionado uma bomba saltando pelo cenário, se o player colidir com ela será game over, e a cada novo grupo de estrelas coletados será adicionado outra bomba ao cenário.
 Primeiro criamos um grupo para bombas e configuramos as colisões:
 ```
