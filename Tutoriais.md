@@ -260,3 +260,193 @@ Objetos podem ser inseridos fora do Canvas, porém não serão visíveis, sendo 
 Depois disso, utilizamos o plugin de física para criar o grupo estático _platforms_. Grupos estáticos não sofrem efeitos de física como a gravidade ou ricochete. O outro tipo de objeto físico são os dinâmicos, esses sofrem efeito da gravidade e outras interações. Em seguida, criamos quatro plataformas em diferentes localizações, utilizando o asset _ground_. Além disso, a primeira plataforma sofre uma alteração de escala, multiplicando suas propriedades de largura e altura por 2 por meio do _setScale(2)_. Por ser um corpo estático, precisamos utilizar a função _refreshBody()_ para atualizar seu estado depois de uma alteração.
 
 ### Parte 2
+[Desenvolvimento do Jogo Parte 2/2](https://youtu.be/6cuMik7nRa0)
+
+####Jogador
+Com o mundo do jogo já construído nos voltamos a criação dos atores e objetos para “povoa-lo”, começando com o jogador e suas animações:
+```
+player = this.physics.add.sprite(100, 450, 'dude');
+
+player.setBounce(0.2);
+player.setCollideWorldBounds(true);
+
+this.anims.create({
+    key: 'left',
+    frames: this.anims.generateFrameNumbers('dude', { start: 0, end: 3 }),
+    frameRate: 10,
+    repeat: -1
+});
+
+this.anims.create({
+    key: 'turn',
+    frames: [ { key: 'dude', frame: 4 } ],
+    frameRate: 20
+});
+
+this.anims.create({
+    key: 'right',
+    frames: this.anims.generateFrameNumbers('dude', { start: 5, end: 8 }),
+    frameRate: 10,
+    repeat: -1
+});
+
+```
+As primeiras 3 linhas do código criam um sprite chamado player, ele é criado através da Factory Physics Game Object (this.physics.add), que significa que ele possui um corpo de Física dinâmico por padrão. Damos a ele um ressalto de 0.2, o que significa que ao cair no chão ele terá um leve ricochete e, na terceira, definimos que ele colidira com os limites do jogo, como definimos uma tela de 800x600 ele não poderá sair dessa área, logo ele permanecerá nos limites da tela.
+O personagem ‘dude’ foi carregado como uma sprite sheet, pois ele contem quadros de animação, se aberto o arquivo ‘dude’ na pasta assets do arquivo do tutorial verá que existem 9 versões do personagem na mesma imagem, 4 para a direita, 4 para a esquerda e 1 encarando a tela.
+Definimos 2 funções de movimentação no plano e uma para quando o personagem estiver parado, e terá um repeat com valor em -1 para a animação entrar em loop.
+####Física
+O Phaser tem suporte a diferentes sistemas de física, para este jogo usaremos o Arcade Physics, pois é mais leve e simples, perfeito para navegadores moveis.
+Quando um Physics Sprite é criado, ele recebe uma propriedade body, que é uma referência ao seu Arcade Physics Body. Este representa o sprite como um corpo físico na engine Arcade Physics.
+Podemos simular gravidade no nosso jogo usando:
+```
+player.body.setGravityY(300)
+```
+Quanto maior o valor mais pesados e mais rápido cairão os objetos. Aproveitando também podemos definir colisões, se abrirmos o jogo com o que fizemos até agora vermos que o player ignora as plataformas criadas e cai para a borda do jogo, se escrevermos: 
+```
+this.physics.add.collider(player, platforms);
+```
+O collider recebe dois objetos, testa colisão e os separa. Nesse caso passamos o sprite do jogador e o grupo das plataformas, a função testa a colisão para todos os membros do grupo, o que nos livra de ter que definir ela para cada objeto em separado.
+Essas duas funções são adicionadas a sessão ‘create’ do código.
+####Controles
+Com a física e o cenário criados precisamos agora fazer o player se movimentar. O phaser dispõe de um gerenciador de inputs do teclado e com essa pequena função:
+```
+cursors = this.input.keyboard.createCursorKeys();
+```
+Podemos preencher o objeto de cursores com quatro propriedades: up, down, left, right, que são todas as instâncias do objeto Key. Então tudo o que precisamos fazer é chamar eles em nosso loop update:
+```
+if (cursors.left.isDown)
+{
+    player.setVelocityX(-160);
+
+    player.anims.play('left', true);
+}
+else if (cursors.right.isDown)
+{
+    player.setVelocityX(160);
+
+    player.anims.play('right', true);
+}
+else
+{
+    player.setVelocityX(0);
+
+    player.anims.play('turn');
+}
+
+if (cursors.up.isDown && player.body.touching.down)
+{
+    player.setVelocityY(-330);
+}
+
+```
+O código primeiro verifica se a direcional ‘left’ está pressionada, se sim se movimentará para a esquerda no plano, indicado pela velocidade negativa, caso não, será verificado se a direcional ‘right’ está, se também não estive então a velocidade será zerada, ocasionando na parada total do personagem e será chamada a animação de turn, que mostrará o índice 4 do sprite ‘dude’.
+A parte final é responsável pela capacidade de pular do personagem, verifica-se se a direcional ‘up’ pressionada, e também verifica se o personagem está colidindo com alguma plataforma, para indicar a necessidade de apoio para pular, caso sim, será definida uma velocidade de 330px/s em direção ao topo e logo após cairá automaticamente devido a gravidade que definimos anteriormente.
+####Estrelas
+Daremos agora um proposito ao jogo criando algumas estrelas para o jogador coletar e assim então aumentando um ‘score’. Na função create adicionamos:
+```
+stars = this.physics.add.group({
+    key: 'star',
+    repeat: 11,
+    setXY: { x: 12, y: 0, stepX: 70 }
+});
+
+stars.children.iterate(function (child) {
+
+    child.setBounceY(Phaser.Math.FloatBetween(0.4, 0.8));
+
+});
+
+```
+Definimos um grupo para elas assim como fizemos com a plataforma, mas ao invés de um objeto estático definimos as estrelas como dinâmicos, para que se movam e saltem.
+Grupos são capazes de receber objetos de configuração para ajudar em sua inificalização. Neste caso, o objeto de configuração do grupo tem 3 partes: Primeiro, ele define a key de textura para ser a imagem de estrela. Isso faz com que filhos criados receberão essa textura por padrão. Em seguida, ele define o valor da propriedade repeat como 11. Pois, como ele cria um filho automaticamente, repetindo 11 vezes significa que obteremos 12 no total.
+A ultima parte é para definir a posição dos filhos, o primeiro será colocado a X:12 e Y:0, o que que fará ter 12px de distancia da margem esquerda e 0px do objeto que colidirá, como ainda não foi definida uma colisão entre as estrelas e as plataformas ou limite da tela, elas passarão direto e sumirão. E também será definido um stepX: 70, o que implica que cada novo filho desse grupo será posicionado a 70px de distância no eixo x do filho anterior.
+A outra função de um ressalto no eixo y, já que as estrelas estão setadas no eixo y em 0 elas cairão até acertar o fundo da tela, quando definida a colisão com as plataformas vão parar a atingi-las, com os valor de bouce definido de 0.4 a 0.8 elas ricochetearão uma quantidade aleatória de vezes entre esses valores até finalmente assentarem.
+Para resolver o problema citado acima sobre a colisão e também para permitir o jogador coletar as estrelas definiremos na função create:
+```
+this.physics.add.collider(stars, platforms);
+this.physics.add.overlap(player, stars, collectStar, null, this);
+```
+Esta segunda linha vai verificar se há uma sobreposição entre as estrelas e o sprite do jogador. E criaremos uma nova função dentro do corpo script:
+```
+function collectStar (player, star)
+{
+    star.disableBody(true, true);
+}
+```
+Que basicamente desativara o objeto e o tornara invisível quando o player o sobrepor.
+####Pontuação
+Para complementar o objetivo das estrelas precisamos definir um score e incrementa-lo a cada estrela coletada. Para isso usamos um Text Game Object. Criamos 2 variáveis, uma para a pontuação e outra para o objeto de texto:
+```
+var score = 0;
+var scoreText;
+```
+E configuramos o scoreText na função create:
+```
+scoreText = this.add.text(16, 16, 'score: 0', { fontSize: '32px', fill: '#000' });
+```
+Definimos, respetivamente, a posição em que aparecerá (16x16), a string padrão (‘score:0’) e um objeto com o tamanho da fonte e a cor, como a fonte não foi definida será utilizada a padrão do Phaser, a courier.
+Com isso precisaremos alterar a função collectStar:
+```
+function collectStar (player, star)
+{
+    star.disableBody(true, true);
+
+    score += 10;
+    scoreText.setText('Score: ' + score);
+}
+```
+Assim será adicionado 10 pontos no score toda vez que uma estrela for coletada.
+####Bombas
+Vamos adicionar alguns inimigos ao jogo agora, a ideia geral é que ao coletar o primeiro grupo de estrelas será adicionado uma bomba saltando pelo cenário, se o player colidir com ela será game over, e a cada novo grupo de estrelas coletados será adicionado outra bomba ao cenário.
+Primeiro criamos um grupo para bombas e configuramos as colisões:
+```
+bombs = this.physics.add.group();
+
+this.physics.add.collider(bombs, platforms);
+
+this.physics.add.collider(player, bombs, hitBomb, null, this);
+
+```
+Também adicionamos uma função para tratar a colisão com o player:
+```
+function hitBomb (player, bomb)
+{
+    this.physics.pause();
+
+    player.setTint(0xff0000);
+
+    player.anims.play('turn');
+
+    gameOver = true;
+}
+```
+E precisamos fazer as bombas aparecerem, então alteramos a função collectStar:
+```
+function collectStar (player, star)
+{
+    star.disableBody(true, true);
+
+    score += 10;
+    scoreText.setText('Score: ' + score);
+
+    if (stars.countActive(true) === 0)
+    {
+        stars.children.iterate(function (child) {
+
+            child.enableBody(true, child.x, 0, true, true);
+
+        });
+
+        var x = (player.x < 400) ? Phaser.Math.Between(400, 800) : Phaser.Math.Between(0, 400);
+
+        var bomb = bombs.create(x, 16, 'bomb');
+        bomb.setBounce(1);
+        bomb.setCollideWorldBounds(true);
+        bomb.setVelocity(Phaser.Math.Between(-200, 200), 20);
+
+    }
+}
+```
+Usamos o countActive para verificar quantas estrelas ainda estão ativas, se não tiver mais nenhuma elas serão reativadas e terão sua posição resetada, e então será criada uma bomba, em uma posição aleatória oposta ao player, ela ricocheteara nas bordas e nas plataformas em uma velocidade aleatoria.
+E com isso o jogo está pronto.
+
