@@ -11,6 +11,12 @@ const express = require('express');
 
 const app = express();
 ```
+```
+app.use(express.json());
+
+const projects = [];
+```
+
 ## MySQL
 A seguir será mostrada algumas formas de se instalar o MySQL no computador.
 
