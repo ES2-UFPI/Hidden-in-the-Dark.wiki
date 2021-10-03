@@ -1,6 +1,37 @@
 # Servidor
 ## NodeJS
+
+1. Baixar o instalador:
+   1. Vá para https://nodejs.org/en/
+   2. Selecione o botão de download da versão LTS, que é a recomendada para a maioria dos usuários.
+2. Instale o Node ao clicar duas vezes no arquivo de download. Siga a instalação a partir das janelas que vão aparecer na sua tela.
+
+### Testando a instalação do Nodejs e do NPM
+
+O jeito mais fácil de testar se tudo correu bem na instalação é checar qual a versão do Node está rodando no computador. Para isso, vá ao terminal/command prompt e digite o seguinte comando para retornar a resposta com a versão mais recente.
+
+```
+>node -v
+v8.9.4
+```
+ 
+O NPM também deve ter sido instalado. Você pode checar da seguinte maneira:
+
+```
+>npm -v
+5.6.0
+```
+
 ## Express
+
+Abra seu projeto no terminal/command prompt, e instale o Express pelo comando
+
+```
+npm install express
+```
+
+Depois vá no arquivo **package.json**, e confira se o Express está listado nas dependências.
+
 ## Exemplo de Código(NodeJS + Express)
 Com o NodeJS e Express devidamente instalados veremos a seguir um exemplo de uso.
 
