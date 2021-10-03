@@ -2,7 +2,9 @@
 ## NodeJS
 ## Express
 ## Exemplo de Código(NodeJS + Express)
-Com o NodeJS e Express devidamente instalamos veremos a seguir um exemplo de uso.
+Com o NodeJS e Express devidamente instalados veremos a seguir um exemplo de uso.
+
+Primeiramente importamos em constantes a funcao de inicializacao do Express juntamente com as requisições e respostas.
 ```
 const { response, request } = require('express');
 const express = require('express');
