@@ -4,7 +4,7 @@
 ## Exemplo de Código(NodeJS + Express)
 Com o NodeJS e Express devidamente instalados veremos a seguir um exemplo de uso.
 
-Primeiramente importamos em constantes a funcao de inicializacao do Express juntamente com as requisições e respostas.
+Dentro do arquivo principal(index.js) do projeto Node, utilizamos a função require() para colocar dentro de constantes a função de inicialização do Express e as requisições e respostas feitas ao back-end da aplicação.
 ```
 const { response, request } = require('express');
 const express = require('express');
