@@ -17,7 +17,7 @@ app.use(express.json());
 
 const projects = [];
 ```
-Agora utilizamos a constante app com o express para criar as rotas da nossa aplicação:* Escolhemos o método HTTP nesse caso um GET.
+Agora utilizamos a constante app com o express para criar as rotas da nossa aplicação, Escolhemos o método HTTP e passamos a rota junto com uma função que recebe como parâmetro a requisição e a resposta, função essa que sera executada quando a rota for acessada.
 ```
 app.get('/projects', (request, response) => {
     const {title} = request.query;
