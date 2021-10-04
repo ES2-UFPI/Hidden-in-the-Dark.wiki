@@ -1,6 +1,6 @@
 # Servidor
 ## NodeJS
-
+### Se preferir assistir o vídeo da instalação clique aqui [Node+Express](https://www.youtube.com/watch?v=UysC4Ii5lQo)
 1. Baixar o instalador:
    1. Vá para https://nodejs.org/en/
    2. Selecione o botão de download da versão LTS, que é a recomendada para a maioria dos usuários.
