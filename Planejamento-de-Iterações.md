@@ -1,0 +1,39 @@
+# Atalhos
+- [1ª Iteração](#1--itera--o)
+
+# Histórico de revisões deste documento
+
+| Data       | Versão | Descrição                         | Ator                                              |
+|------------|--------|-----------------------------------|---------------------------------------------------|
+| 04/10/2021 | 0.1    | Sprint 1: Planejamento            | [Felipe Torres](https://github.com/felipetorress)    |
+
+
+# 1ª Iteração
+## Informações do Sprint
+| Descrição       | Valor                                          |
+|-----------------|------------------------------------------------|
+| Data de início  | 06/10/2021                                     |
+| Data de término | 18/10/2021                                     |
+| Total de pontos | 81                                             |
+| Duração         | 12 dias                                        |
+| Líder           | [Felipe Torres](https://github.com/felipetorress) |
+
+## Papéis
+| Papel                     | Nome                                                       |
+|---------------------------|------------------------------------------------------------|
+| Desenvolvedor e Avaliador | <a href="https://github.com/FelipeTorress">Felipe Torres</a>   |
+| Desenvolvedor e Avaliador | <a href="https://github.com/tiratreco">Gustavo André</a>       |
+| Desenvolvedor e Avaliador |  <a href="https://github.com/sirwez">Wesley</a>             |
+| Desenvolvedor e Avaliador | <a href="https://github.com/LucasG-Silva">Lucas</a> |
+| Desenvolvedor e Avaliador | <a href="https://github.com/gustavogk">Gustavo Assunção</a>       |
+
+## História planejada do Sprint
+| Backlog item        | Atividade         | Issues | Pontos | Responsável                                                                                        | Finalizada             |
+|-----------------------------------|-------------------------------------------------------------|--------|--------|----------------------------------------------------------------------------------------------------|------------------------|
+| PB-1: Criar mapa          | Criar o primeiro mapa do jogo          | [#1](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/1)       | 25     | [Gustavo Assunção](https://github.com/gustavogk)   [Weslley](https://github.com/sirwez)                                                     | <ul><li>[ ] </li></ul> |
+| PB-2: Adquirir e importar sprites          | Adquirir e importar as 2 sprites iniciais do jogo (Hidder e Seeker)       | [#2](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/2)       | 3     | [Gustavo André](https://github.com/tiratreco)       | <ul><li> [ ] </li></ul>
+| PB-3: Movimentação básica do Seeker          |  Implementar as especificidades de movimento do Seeker   | [#3](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/3)       | 15     | [Lucas](https://github.com/LucasG-Silva) | <ul><li>[ ] </li></ul>
+| PB-4: Movimentação básica do Hidder |  Implementar as especificidades de movimento do Hidder | [#4](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/4)       | 15     | [Felipe](https://github.com/felipetorress) | <ul><li>[ ] </li></ul>
+| PB-5: Criação do objetivo dos Hidders |  Encontrar e importar o asset dos objetivos dos hidders (caixas para serem abertas)| [#5](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/5)       | 3     | [Felipe](https://github.com/felipetorress) | <ul><li>[ ] </li></ul>
+| PB-5: Inserir os objetivos dos hidders no mapa |  Inserir os objetivos dos hidders (caixas) no mapa | [#6](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/6)       | 5     | [Gustavo André](https://github.com/tiratreco) | <ul><li>[ ] </li></ul>
+| PB-5: Interação dos hidders com o objetivo |  Fazer com que o hidder interaja por 10 segundos com a caixa | [#7](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/7)       | 15     | [Lucas](https://github.com/LucasG-Silva) | <ul><li>[ ] </li></ul>
