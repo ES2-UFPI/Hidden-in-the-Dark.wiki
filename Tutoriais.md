@@ -1,5 +1,6 @@
 # Servidor
 ## NodeJS
+
 Se preferir assistir o vídeo da instalação clique aqui [Node+Express](https://www.youtube.com/watch?v=UysC4Ii5lQo)
 
 ### Instalando NodeJs
@@ -35,6 +36,8 @@ npm install express
 Depois vá no arquivo **package.json**, e confira se o Express está listado nas dependências.
 
 ## Exemplo de Código(NodeJS + Express)
+
+Se preferir assista o tutorial em vídeo [Exemplo utilizando Node.js e Express](https://youtu.be/PuHe5_mCDto?list=LL)
 Com o NodeJS e Express devidamente instalados veremos a seguir um exemplo de uso.
 
 Dentro do arquivo principal(index.js) do projeto Node, utilizamos a função require() para colocar dentro de constantes a função de inicialização do Express e as requisições e respostas feitas ao back-end da aplicação e logo em seguida inicializamos o express dentro de uma constante app.
