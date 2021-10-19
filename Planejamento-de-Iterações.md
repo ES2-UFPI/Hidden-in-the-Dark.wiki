@@ -35,5 +35,37 @@
 | PB-3: Movimentação básica do Seeker          |  Implementar as especificidades de movimento do Seeker   | [#3](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/3)       | 15     | [Gustavo André](https://github.com/tiratreco) | <ul><li>[x] </li></ul>
 | PB-4: Movimentação básica do Hidder |  Implementar as especificidades de movimento do Hidder | [#4](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/4)       | 15     | [Felipe](https://github.com/felipetorress) | <ul><li>[x] </li></ul>
 | PB-5: Criação do objetivo dos Hidders |  Encontrar e importar o asset dos objetivos dos hidders (caixas para serem abertas)| [#5](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/5)       | 3     | [Lucas](https://github.com/LucasG-Silva) | <ul><li>[x] </li></ul>
-| PB-5: Inserir os objetivos dos hidders no mapa |  Inserir os objetivos dos hidders (caixas) no mapa | [#6](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/6)       | 5     | [Gustavo Assunção](https://github.com/gustavogk)   [Weslley](https://github.com/sirwez) | <ul><li>[ ] </li></ul>
-| PB-5: Interação dos hidders com o objetivo |  Fazer com que o hidder interaja por 10 segundos com a caixa | [#7](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/7)       | 15     | [Lucas](https://github.com/LucasG-Silva) [Gustavo André](https://github.com/tiratreco)| <ul><li>[ ] </li></ul>
+| PB-5: Inserir os objetivos dos hidders no mapa |  Inserir os objetivos dos hidders (caixas) no mapa | [#6](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/6)       | 5     | [Gustavo Assunção](https://github.com/gustavogk)   [Weslley](https://github.com/sirwez) | <ul><li> [x] </li></ul>
+| PB-5: Interação dos hidders com o objetivo |  Fazer com que o hidder interaja por 10 segundos com a caixa | [#7](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/7)       | 15     | [Lucas](https://github.com/LucasG-Silva) [Gustavo André](https://github.com/tiratreco)| <ul><li> [x] </li></ul>
+
+## Avaliação de desempenho
+| Membro                                                     | Desempenho                               | Avaliação |
+|------------------------------------------------------------|------------------------------------------|-----------|
+| [Felipe Torres](https://github.com/felipetorress)          | Executou com êxito suas atividades.      | 1.0       |
+| [Gustavo André](https://github.com/tiratreco)              | Executou com êxito suas atividades.      | 1.0       |
+| [Lucas](https://github.com/LucasG-Silva)                   | Executou com êxito suas atividades.      | 1.0       |
+| [Weslley](https://github.com/sirwez)                       | Executou com êxito suas atividades.      | 1.0       |
+| [Gustavo Assunção](https://github.com/gustavogk)           | Executou com êxito suas atividades.      | 1.0       |
+
+Todos os participantes fizeram suas atividade assim como requerido.
+
+## Sprint Review
+### Planejado
+- Criar mapa
+- Adquirir e importar sprites
+- Movimentação básica do _Seeker_
+- Movimentação básica do _Hidder_
+- Criação do objetivo dos _Hidders_
+- Inserir os objetivos dos _Hidders_ no mapa
+- Interação dos _Hidders_ com o objetivo
+
+### Implementado
+- Todas as atividades planejadas foram implementadas.
+
+## Sprint Retrospective
+### Problemas
+- A área de colisão dos _Hidders_ com objetivos está muito grande (por conta do asset), será necessário um meio de diminui-lo.
+- Necessário refinamento na interação do _Hidder_ com os objetivos. A animação está feita porem ainda falta a mecânica de interagir por um certo tempo para concluir o objetivo.
+
+### Ações
+- Adicionar novos itens no Product Backlog e reavaliar as prioridades;
