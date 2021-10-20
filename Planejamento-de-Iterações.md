@@ -57,15 +57,13 @@ Todos os participantes fizeram suas atividade assim como requerido.
 - Movimentação básica do _Hidder_
 - Criação do objetivo dos _Hidders_
 - Inserir os objetivos dos _Hidders_ no mapa
-- Interação dos _Hidders_ com o objetivo
 
-### Implementado
-- Todas as atividades planejadas foram implementadas.
+### Não Implementado
+- Necessário refinar na interação do _Hidder_ com os objetivos. A animação e interação está feita, porem ainda falta a mecânica de interagir por um certo tempo para concluir o objetivo.
+
 
 ## Sprint Retrospective
 ### Problemas
-- A área de colisão dos _Hidders_ com objetivos está muito grande (por conta do asset), será necessário um meio de diminui-lo.
-- Necessário refinamento na interação do _Hidder_ com os objetivos. A animação está feita porem ainda falta a mecânica de interagir por um certo tempo para concluir o objetivo.
 
 ### Ações
 - Adicionar novos itens no Product Backlog e reavaliar as prioridades;
