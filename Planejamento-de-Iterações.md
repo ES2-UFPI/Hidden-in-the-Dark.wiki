@@ -57,6 +57,7 @@ Todos os participantes fizeram suas atividade assim como requerido.
 - Movimentação básica do _Hidder_
 - Criação do objetivo dos _Hidders_
 - Inserir os objetivos dos _Hidders_ no mapa
+- Fazer com que o _Hidder_ interaja por 10 segundos com a caixa
 
 ### Não Implementado
 - Necessário refinar na interação do _Hidder_ com os objetivos. A animação e interação está feita, porem ainda falta a mecânica de interagir por um certo tempo para concluir o objetivo.
