@@ -1,12 +1,13 @@
 # Atalhos
 - [1ª Iteração](#1--itera--o)
-
+- [2ª Iteração](#2--itera--o)
 # Histórico de revisões deste documento
 
 | Data       | Versão | Descrição                         | Ator                                              |
 |------------|--------|-----------------------------------|---------------------------------------------------|
-| 04/10/2021 | 0.1    | Sprint 1: Planejamento            | [Felipe Torres](https://github.com/felipetorress)    |
-
+| 04/10/2021 | 0.1    | Sprint 1: Planejamento            | [Felipe Torres](https://github.com/felipetorress) |
+| 20/10/2021 | 0.1    | Adição da Retrospectiva da 1ª iteração| [Felipe Torres](https://github.com/felipetorress) |
+| 20/10/2021 | 0.1    | Sprint 2: Planejamento            | [Gustavo Assunção](https://github.com/gustavogk) |
 
 # 1ª Iteração
 ## Informações do Sprint
@@ -72,3 +73,31 @@ Todos os participantes fizeram suas atividade assim como requerido.
 ### Ações
 - Aprofundar no estudo sobre as ferramentas utilizadas.
 - Adicionar novos itens no Product Backlog, itens estes vindos da quebra de outras atividades e reavaliar as prioridades.
+
+# 2ª Iteração
+## Informações do Sprint
+| Descrição       | Valor                                          |
+|-----------------|------------------------------------------------|
+| Data de início  | 27/10/2021                                     |
+| Data de término | 08/11/2021                                     |
+| Total de pontos | 120                                            |
+| Duração         | 12 dias                                        |
+| Líder           |[Gustavo Assunção](https://github.com/gustavogk)|
+
+## Papéis
+| Papel                     | Nome                                                       |
+|---------------------------|------------------------------------------------------------|
+| Desenvolvedor e Avaliador | <a href="https://github.com/FelipeTorress">Felipe Torres</a>|
+| Desenvolvedor e Avaliador | <a href="https://github.com/tiratreco">Gustavo André</a>    |
+| Desenvolvedor e Avaliador |  <a href="https://github.com/sirwez">Wesley</a>             |
+| Desenvolvedor e Avaliador | <a href="https://github.com/LucasG-Silva">Lucas</a> |
+| Desenvolvedor e Avaliador | <a href="https://github.com/gustavogk">Gustavo Assunção</a> |
+
+## História planejada do Sprint
+| Backlog item        | Atividade         | Issues | Pontos | Responsável                                                                                        | Finalizada             |
+|-----------------------------------|-------------------------------------------------------------|--------|--------|----------------------------------------------------------------------------------------------------|------------------------|
+| PB-5: Interação dos hidders com o objetivo |  Fazer com que o hidder interaja por 10 segundos com a caixa | [#24](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/24)       | 15     | [Gustavo André](https://github.com/tiratreco)| <ul>não</ul>
+| PB-6: Inclusão da mecanica básica de visão do Seeker e Hidder |  Implementar as especificidades de visão do Seeker e Hidder | [#8](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/8)   [#9](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/9)    | 25     | [Gustavo André](https://github.com/tiratreco) [Felipe Torres](https://github.com/felipetorress) | <ul>não</ul>
+| PB-7: Criar Mecanica do Seeker capturar um Hidder |  Funcionalidade do Seeker de poder capturar um Hidder na partida  | [#25](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/25)       | 40     | [Lucas](https://github.com/LucasG-Silva) | <ul>não</ul>
+| PB-8: Encontrar os efeitos sonoros para jogo |  Procurar os efeitos sonoros para ser utilizado no jogo  | [#26](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/26)       | 10     | [Felipe Torres](https://github.com/felipetorress) [Gustavo Assunção](https://github.com/gustavogk)| <ul>não</ul>
+| PB-9: Inserção do efeitos sonoros |  Inserção de efeito sonoros que serão utilizados no jogo  | [#27](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/27)       | 30     | [Gustavo Assunção](https://github.com/gustavogk) [Weslley](https://github.com/sirwez)| <ul>não</ul>
