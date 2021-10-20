@@ -30,13 +30,13 @@
 ## História planejada do Sprint
 | Backlog item        | Atividade         | Issues | Pontos | Responsável                                                                                        | Finalizada             |
 |-----------------------------------|-------------------------------------------------------------|--------|--------|----------------------------------------------------------------------------------------------------|------------------------|
-| PB-1: Criar mapa          | Criar o primeiro mapa do jogo          | [#1](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/1)       | 25     | [Gustavo Assunção](https://github.com/gustavogk)   [Weslley](https://github.com/sirwez)                                                     | <ul><li>[ ] </li></ul> |
-| PB-2: Adquirir e importar sprites          | Adquirir e importar as 2 sprites iniciais do jogo (Hidder e Seeker)       | [#2](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/2)       | 3     | [Felipe](https://github.com/felipetorress)       | <ul><li> [x] </li></ul>
-| PB-3: Movimentação básica do Seeker          |  Implementar as especificidades de movimento do Seeker   | [#3](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/3)       | 15     | [Gustavo André](https://github.com/tiratreco) | <ul><li>[x] </li></ul>
-| PB-4: Movimentação básica do Hidder |  Implementar as especificidades de movimento do Hidder | [#4](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/4)       | 15     | [Felipe](https://github.com/felipetorress) | <ul><li>[x] </li></ul>
-| PB-5: Criação do objetivo dos Hidders |  Encontrar e importar o asset dos objetivos dos hidders (caixas para serem abertas)| [#5](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/5)       | 3     | [Lucas](https://github.com/LucasG-Silva) | <ul><li>[x] </li></ul>
-| PB-5: Inserir os objetivos dos hidders no mapa |  Inserir os objetivos dos hidders (caixas) no mapa | [#6](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/6)       | 5     | [Gustavo Assunção](https://github.com/gustavogk)   [Weslley](https://github.com/sirwez) | <ul><li> [x] </li></ul>
-| PB-5: Interação dos hidders com o objetivo |  Fazer com que o hidder interaja por 10 segundos com a caixa | [#7](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/7)       | 15     | [Lucas](https://github.com/LucasG-Silva) [Gustavo André](https://github.com/tiratreco)| <ul><li> [x] </li></ul>
+| PB-1: Criar mapa          | Criar o primeiro mapa do jogo          | [#1](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/1)       | 25     | [Gustavo Assunção](https://github.com/gustavogk)   [Weslley](https://github.com/sirwez)                                                     | <ul>sim</ul> |
+| PB-2: Adquirir e importar sprites          | Adquirir e importar as 2 sprites iniciais do jogo (Hidder e Seeker)       | [#2](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/2)       | 3     | [Felipe](https://github.com/felipetorress)       | <ul>sim</ul>
+| PB-3: Movimentação básica do Seeker          |  Implementar as especificidades de movimento do Seeker   | [#3](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/3)       | 15     | [Gustavo André](https://github.com/tiratreco) | <ul>sim</ul>
+| PB-4: Movimentação básica do Hidder |  Implementar as especificidades de movimento do Hidder | [#4](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/4)       | 15     | [Felipe](https://github.com/felipetorress) | <ul>sim</ul>
+| PB-5: Criação do objetivo dos Hidders |  Encontrar e importar o asset dos objetivos dos hidders (caixas para serem abertas)| [#5](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/5)       | 3     | [Lucas](https://github.com/LucasG-Silva) | <ul>sim</ul>
+| PB-5: Inserir os objetivos dos hidders no mapa |  Inserir os objetivos dos hidders (caixas) no mapa | [#6](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/6)       | 5     | [Gustavo Assunção](https://github.com/gustavogk)   [Weslley](https://github.com/sirwez) | <ul>sim</ul>
+| PB-5: Interação dos hidders com o objetivo |  Fazer com que o hidder interaja por 10 segundos com a caixa | [#7](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/7)       | 15     | [Lucas](https://github.com/LucasG-Silva) [Gustavo André](https://github.com/tiratreco)| <ul>não</ul>
 
 ## Avaliação de desempenho
 | Membro                                                     | Desempenho                               | Avaliação |
@@ -65,6 +65,10 @@ Todos os participantes fizeram suas atividade assim como requerido.
 
 ## Sprint Retrospective
 ### Problemas
+- Pouco domínio de design ao fazer o mapa e na utilização da ferramenta que possibilita o mesmo (Tiled).
+- Inexperiência no uso da ferramenta de criação de jogos de navegador (Phaser.JS).
+- Problemas na divisão das atividades do Product Backlog, algumas atividades deviam ter sido quebrada em menores.
 
 ### Ações
-- Adicionar novos itens no Product Backlog e reavaliar as prioridades;
+- Aprofundar no estudo sobre as ferramentas utilizadas.
+- Adicionar novos itens no Product Backlog, itens estes vindos da quebra de outras atividades e reavaliar as prioridades.
