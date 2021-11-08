@@ -1,6 +1,7 @@
 # Atalhos
 - [1ª Iteração](#1ª-iteração)
 - [2ª Iteração](#2ª-iteração)
+- [3ª Iteração](#3ª-iteração)
 # Histórico de revisões deste documento
 
 | Data       | Versão | Descrição                         | Ator                                              |
@@ -122,3 +123,12 @@ Todos os participantes fizeram suas atividade assim como requerido.
 
 ### Não Implementado
 - Não foram realizados testes para aplicação
+
+## Sprint Retrospective
+### Problemas
+- Alguns Membros ainda não dominam conceitos da Framework Phaser 3 
+
+### Ações
+- Aprofundar no estudo sobre a Framework
+
+# 3ª Iteração
