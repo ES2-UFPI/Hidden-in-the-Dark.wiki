@@ -101,3 +101,24 @@ Todos os participantes fizeram suas atividade assim como requerido.
 | PB-7: Criar Mecanica do Seeker capturar um Hidder |  Funcionalidade do Seeker de poder capturar um Hidder na partida  | [#25](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/25)       | 40     | [Lucas](https://github.com/LucasG-Silva) | <ul>não</ul>
 | PB-8: Encontrar os efeitos sonoros para jogo |  Procurar os efeitos sonoros para ser utilizado no jogo  | [#26](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/26)       | 10     | [Gustavo Assunção](https://github.com/gustavogk) [Weslley](https://github.com/sirwez)| <ul>não</ul>
 | PB-9: Inserção do efeitos sonoros |  Inserção de efeito sonoros que serão utilizados no jogo  | [#27](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/27)       | 30     | [Gustavo Assunção](https://github.com/gustavogk) [Weslley](https://github.com/sirwez)| <ul>não</ul>
+
+## Avaliação de desempenho
+| Membro                                                     | Desempenho                               | Avaliação |
+|------------------------------------------------------------|------------------------------------------|-----------|
+| [Felipe Torres](https://github.com/felipetorress)          | Executou com êxito suas atividades.(corrigiu bugs de som)      | 1.5       |
+| [Gustavo André](https://github.com/tiratreco)              | Executou com êxito suas atividades.(auxiliou o restante do grupo com as tasks)     | 1.5       |
+| [Lucas](https://github.com/LucasG-Silva)                   | Executou com êxito suas atividades.      | 1.0       |
+| [Weslley](https://github.com/sirwez)                       | Executou com êxito suas atividades.      | 1.0       |
+| [Gustavo Assunção](https://github.com/gustavogk)           | Executou com êxito suas atividades.      | 1.0       |
+
+## Sprint Review
+### Planejado
+- Inserir os efeitos sonoros no jogo
+- Criar Mecanica do Seeker capturar um Hidder
+- Melhorar a mecanica dos Hidders interagir com os objetivos
+- Consertar o Hitbox dos objetivos
+- Implementar CI/CD
+- Realizar Testes da Aplicação
+
+### Não Implementado
+- Não foram realizados testes para aplicação
