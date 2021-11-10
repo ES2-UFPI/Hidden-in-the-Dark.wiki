@@ -132,3 +132,29 @@ Todos os participantes fizeram suas atividade assim como requerido.
 - Aprofundar no estudo sobre a Framework
 
 # 3ª Iteração
+## Informações do Sprint
+| Descrição       | Valor                                          |
+|-----------------|------------------------------------------------|
+| Data de início  | 10/11/2021                                     |
+| Data de término | 24/11/2021                                     |
+| Total de pontos | 165                                            |
+| Duração         | 14 dias                                        |
+| Líder           | [Weslley](https://github.com/sirwez)           |
+
+## Papéis
+| Papel                     | Nome                                                       |
+|---------------------------|------------------------------------------------------------|
+| Desenvolvedor e Avaliador | <a href="https://github.com/FelipeTorress">Felipe Torres</a>   |
+| Desenvolvedor e Avaliador | <a href="https://github.com/tiratreco">Gustavo André</a>       |
+| Desenvolvedor e Avaliador |  <a href="https://github.com/sirwez">Wesley</a>             |
+| Desenvolvedor e Avaliador | <a href="https://github.com/LucasG-Silva">Lucas</a> |
+| Desenvolvedor e Avaliador | <a href="https://github.com/gustavogk">Gustavo Assunção</a>       |
+
+## História planejada do Sprint
+| Backlog item        | Atividade         | Issues | Pontos | Responsável                                                                                        | Finalizada             |
+|-----------------------------------|-------------------------------------------------------------|--------|--------|----------------------------------------------------------------------------------------------------|------------------------|
+| PB-10: Criação dos portões de saída          | Criar os portões de saída dos Hidders no jogo      | [#53](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/53)       |   25   |    [Gustavo Assunção](https://github.com/gustavogk)        | <ul>não</ul> |
+| PB-11: Finalizar a partida          | Fazer com que o Hidder ou Seeker ganhe a partida      | [#54](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/54)       |  20  | [Gustavo André](https://github.com/tiratreco) <br>  [Felipe Torres](https://github.com/felipetorress)                                                    | <ul>não</ul> |
+| PB-12: Criação do Menu do jogo          | Criação do menu que ira gerenciar o jogo      | [#55](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/55)       |   40   |  [Lucas](https://github.com/LucasG-Silva)  | <ul>não</ul> |
+| PB-13: Criação do sistema de Partidas Online          | Permite que jogadores joguem contra outros na internet      | [#56](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/56)       |   60   | [Gustavo André](https://github.com/tiratreco) <br> [Felipe Torres](https://github.com/felipetorress)                                                     | <ul>não</ul> |
+| PB-14: Login de usuário          | Login no jogo para usuários cadastrados      | [#57](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/57)       |   20   |    [Weslley](https://github.com/sirwez)    | <ul>não</ul> |
