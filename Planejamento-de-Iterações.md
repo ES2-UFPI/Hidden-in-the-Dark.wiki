@@ -106,8 +106,8 @@ Todos os participantes fizeram suas atividade assim como requerido.
 ## Avaliação de desempenho
 | Membro                                                     | Desempenho                               | Avaliação |
 |------------------------------------------------------------|------------------------------------------|-----------|
-| [Felipe Torres](https://github.com/felipetorress)          | Executou com êxito suas atividades.(corrigiu bugs de som)      | 1.5       |
-| [Gustavo André](https://github.com/tiratreco)              | Executou com êxito suas atividades.(auxiliou o restante do grupo com as tasks)     | 1.5       |
+| [Felipe Torres](https://github.com/felipetorress)          | Executou com êxito suas atividades.(corrigiu bugs de som)      | 1.0       |
+| [Gustavo André](https://github.com/tiratreco)              | Executou com êxito suas atividades.(auxiliou o restante do grupo com as tasks)     | 1.0       |
 | [Lucas](https://github.com/LucasG-Silva)                   | Executou com êxito suas atividades.      | 1.0       |
 | [Weslley](https://github.com/sirwez)                       | Executou com êxito suas atividades.      | 1.0       |
 | [Gustavo Assunção](https://github.com/gustavogk)           | Executou com êxito suas atividades.      | 1.0       |
