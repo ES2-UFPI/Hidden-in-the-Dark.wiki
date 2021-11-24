@@ -2,6 +2,7 @@
 - [1ª Iteração](#1ª-iteração)
 - [2ª Iteração](#2ª-iteração)
 - [3ª Iteração](#3ª-iteração)
+- [Testes](Testes)
 # Histórico de revisões deste documento
 
 | Data       | Versão | Descrição                         | Ator                                              |
