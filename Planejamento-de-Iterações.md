@@ -158,3 +158,25 @@ Todos os participantes fizeram suas atividade assim como requerido.
 | PB-12: Criação do Menu do jogo          | Criação do menu que ira gerenciar o jogo      | [#55](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/55)       |   40   |  [Lucas](https://github.com/LucasG-Silva)  | <ul>não</ul> |
 | PB-13: Criação do sistema de Partidas Online          | Permite que jogadores joguem contra outros na internet      | [#56](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/56)       |   60   | [Gustavo André](https://github.com/tiratreco) <br> [Felipe Torres](https://github.com/felipetorress)                                                     | <ul>não</ul> |
 | PB-14: Login de usuário          | Login no jogo para usuários cadastrados      | [#57](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/57)       |   20   |    [Weslley](https://github.com/sirwez)    | <ul>não</ul> |
+
+
+## Avaliação de desempenho
+| Membro                                                     | Desempenho                               | Avaliação |
+|------------------------------------------------------------|------------------------------------------|-----------|
+| [Felipe Torres](https://github.com/felipetorress)          | Executou com êxito suas atividades.      | 1.0       |
+| [Gustavo André](https://github.com/tiratreco)              | Executou com êxito suas atividades.      | 1.0       |
+| [Lucas](https://github.com/LucasG-Silva)                   | Executou com êxito suas atividades.      | 1.0       |
+| [Weslley](https://github.com/sirwez)                       | Executou com êxito suas atividades.      | 1.0       |
+| [Gustavo Assunção](https://github.com/gustavogk)           | Executou com êxito suas atividades.      | 1.0       |
+
+## Sprint Review
+### Planejado
+- Criar os portões de saida
+- Finalizar partida
+- Criação do Menu do Jogo
+- Criação do sistema de partida Online
+- Login de usuário
+
+### Não implementado
+- Login de usuário mais complexo
+- Finalizar partida
