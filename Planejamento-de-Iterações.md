@@ -180,3 +180,7 @@ Todos os participantes fizeram suas atividade assim como requerido.
 ### Não implementado
 - Login de usuário mais complexo
 - Finalizar partida
+
+## Sprint Retrospective
+### Problemas
+- A equipe não tinha experiência com a implementação online.
