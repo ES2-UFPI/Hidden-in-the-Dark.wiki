@@ -8,7 +8,10 @@
 |------------|--------|-----------------------------------|---------------------------------------------------|
 | 04/10/2021 | 0.1    | Sprint 1: Planejamento            | [Felipe Torres](https://github.com/felipetorress) |
 | 20/10/2021 | 0.1    | Adição da Retrospectiva da 1ª iteração| [Felipe Torres](https://github.com/felipetorress) |
-| 20/10/2021 | 0.1    | Sprint 2: Planejamento            | [Gustavo Assunção](https://github.com/gustavogk) |
+| 20/10/2021 | 0.2    | Sprint 2: Planejamento            | [Gustavo Assunção](https://github.com/gustavogk) |
+| 08/11/2021 | 0.2    | Adição da Retrospectiva da 2ª iteração | [Gustavo Assunção](https://github.com/gustavogk) |
+| 09/11/2021 | 1.0    | Sprint 3: Planejamento            | [Weslley](https://github.com/sirwez) |
+| 24/11/2021 | 1.0    | Adição da Retrospectiva da 3ª iteração | [Weslley](https://github.com/sirwez) |
 
 # 1ª Iteração
 ## Informações do Sprint
@@ -153,10 +156,10 @@ Todos os participantes fizeram suas atividade assim como requerido.
 ## História planejada do Sprint
 | Backlog item        | Atividade         | Issues | Pontos | Responsável                                                                                        | Finalizada             |
 |-----------------------------------|-------------------------------------------------------------|--------|--------|----------------------------------------------------------------------------------------------------|------------------------|
-| PB-10: Criação dos portões de saída          | Criar os portões de saída dos Hidders no jogo      | [#53](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/53)       |   25   |    [Gustavo Assunção](https://github.com/gustavogk)        | <ul>não</ul> |
+| PB-10: Criação dos portões de saída          | Criar os portões de saída dos Hidders no jogo      | [#53](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/53)       |   25   |    [Gustavo Assunção](https://github.com/gustavogk)        | <ul>sim</ul> |
 | PB-11: Finalizar a partida          | Fazer com que o Hidder ou Seeker ganhe a partida      | [#54](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/54)       |  20  | [Gustavo André](https://github.com/tiratreco) <br>  [Felipe Torres](https://github.com/felipetorress)                                                    | <ul>não</ul> |
-| PB-12: Criação do Menu do jogo          | Criação do menu que ira gerenciar o jogo      | [#55](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/55)       |   40   |  [Lucas](https://github.com/LucasG-Silva)  | <ul>não</ul> |
-| PB-13: Criação do sistema de Partidas Online          | Permite que jogadores joguem contra outros na internet      | [#56](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/56)       |   60   | [Gustavo André](https://github.com/tiratreco) <br> [Felipe Torres](https://github.com/felipetorress)                                                     | <ul>não</ul> |
+| PB-12: Criação do Menu do jogo          | Criação do menu que ira gerenciar o jogo      | [#55](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/55)       |   40   |  [Lucas](https://github.com/LucasG-Silva) <br> [Weslley](https://github.com/sirwez) | <ul>sim</ul> |
+| PB-13: Criação do sistema de Partidas Online          | Permite que jogadores joguem contra outros na internet      | [#56](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/56)       |   60   | [Gustavo André](https://github.com/tiratreco) <br> [Felipe Torres](https://github.com/felipetorress)                                                     | <ul>sim</ul> |
 | PB-14: Login de usuário          | Login no jogo para usuários cadastrados      | [#57](https://github.com/ES2-UFPI/Hidden-in-the-Dark/issues/57)       |   20   |    [Weslley](https://github.com/sirwez)    | <ul>não</ul> |
 
 
@@ -183,4 +186,4 @@ Todos os participantes fizeram suas atividade assim como requerido.
 
 ## Sprint Retrospective
 ### Problemas
-- A equipe não tinha experiência com a implementação online.
+- A equipe não tinha experiência com a implementação de jogos online.
